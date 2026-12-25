@@ -18,9 +18,9 @@ export function AdminLayout({ activeSection, onSelectSection, children }) {
     <div className="admin-shell">
       <aside className="admin-sidebar">
         <Link to="/" className="brand-logo" style={{ paddingLeft: 4 }}>
-          <span className="brand-mark">K</span>
+          <span className="brand-mark">S</span>
           <span className="brand-wordmark">
-            <strong>Kartora</strong>
+            <strong>SwipeTrack</strong>
             <span>Seller Console</span>
           </span>
         </Link>

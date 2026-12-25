@@ -3,8 +3,8 @@ import { INITIAL_PRODUCTS } from '../data/products';
 import { INITIAL_ORDERS } from '../data/mockOrders';
 import { getProductFallbackImage, readFromStorage, writeToStorage } from '../utils/formatters';
 
-const PRODUCTS_STORAGE_KEY = 'kartora_products_v3';
-const ORDERS_STORAGE_KEY = 'kartora_orders_v3';
+const PRODUCTS_STORAGE_KEY = 'swipetrack_products_v1';
+const ORDERS_STORAGE_KEY = 'swipetrack_orders_v1';
 
 function isValidInrCatalog(list) {
   if (!Array.isArray(list) || list.length === 0) return false;
@@ -127,10 +127,10 @@ export function ProductProvider({ children }) {
 
   const placeOrder = useCallback(({ user, items, subtotal, discount, total, shippingAddress }) => {
     const newOrder = {
-      id: `KRT-${Math.floor(10000 + Math.random() * 89999)}`,
+      id: `SWT-${Math.floor(10000 + Math.random() * 89999)}`,
       userId: user?.id || 'guest',
       customerName: user?.name || 'Guest Shopper',
-      customerEmail: user?.email || 'guest@kartora.in',
+      customerEmail: user?.email || 'guest@swipetrack.in',
       date: new Date().toISOString().slice(0, 10),
       status: 'Processing',
       paymentMethod: shippingAddress?.paymentMethod || 'UPI / Card',

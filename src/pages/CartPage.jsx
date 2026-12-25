@@ -98,7 +98,7 @@ export default function CartPage() {
             </div>
             <h1 style={{ fontSize: '1.65rem', marginBottom: 8 }}>Order Placed Successfully!</h1>
             <p style={{ color: 'var(--text-secondary)', marginBottom: 18 }}>
-              Thank you for shopping with Kartora. Order <strong className="mono">{orderConfirmed.id}</strong> for{' '}
+              Thank you for shopping with SwipeTrack. Order <strong className="mono">{orderConfirmed.id}</strong> for{' '}
               <strong>{formatCurrency(orderConfirmed.total)}</strong> via <strong>{orderConfirmed.paymentMethod}</strong> is confirmed.
             </p>
             <div style={{ display: 'flex', gap: 10, justifyContent: 'center', flexWrap: 'wrap' }}>
@@ -119,7 +119,7 @@ export default function CartPage() {
         <div className="container">
           <EmptyState
             icon={ShoppingCart}
-            title="Your Kartora basket is empty"
+            title="Your SwipeTrack basket is empty"
             description="Shop today's deals, electronics, fashion, and home essentials with free delivery above ₹499."
             action={
               <Link to="/products" className="btn btn-amber btn-lg">
@@ -227,7 +227,7 @@ export default function CartPage() {
             ))}
           </div>
 
-          {/* Flipkart-style Price Details Sidebar */}
+          {/* Price Details Sidebar */}
           <aside className="card" style={{ position: 'sticky', top: 116 }}>
             <h2 style={{ fontSize: '0.92rem', textTransform: 'uppercase', letterSpacing: '0.04em', color: 'var(--text-muted)', paddingBottom: 12, borderBottom: '1px solid var(--border-color)', marginBottom: 14 }}>
               Price Details

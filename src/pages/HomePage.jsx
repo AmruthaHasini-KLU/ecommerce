@@ -42,7 +42,7 @@ export default function HomePage() {
     [products]
   );
 
-  // Amazon-style 4-column Quad Merchandising Boxes
+  // 4-column Quad Merchandising Boxes
   const quadBoxes = useMemo(() => {
     const byCat = (cat) => products.filter((p) => p.category === cat).slice(0, 4);
     return [
@@ -77,7 +77,7 @@ export default function HomePage() {
 
   return (
     <div>
-      {/* Flipkart-style Visual Category Strip */}
+      {/* Visual Category Strip */}
       <div className="visual-cat-strip">
         <div className="container visual-cat-grid">
           <Link to="/products?deal=true" className="visual-cat-item">
@@ -210,7 +210,7 @@ export default function HomePage() {
                 <ShieldCheck size={19} />
               </div>
               <div>
-                <strong>Kartora Assured Quality</strong>
+                <strong>SwipeTrack Assured Quality</strong>
                 <span>100% genuine &amp; verified brands</span>
               </div>
             </div>
@@ -227,7 +227,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Amazon-Style 4-Column Quad Merchandising Grid */}
+      {/* 4-Column Quad Merchandising Grid */}
       <section className="page-section">
         <div className="container">
           <div className="quad-grid">
@@ -275,7 +275,7 @@ export default function HomePage() {
           <div className="shelf-card">
             <div className="shelf-header">
               <div>
-                <h2 className="shelf-title">Best Sellers on Kartora</h2>
+                <h2 className="shelf-title">Best Sellers on SwipeTrack</h2>
                 <p className="shelf-subtitle">Top-rated picks loved by lakhs of shoppers across India</p>
               </div>
               <Link to="/products" className="btn btn-primary btn-sm">
@@ -296,10 +296,10 @@ export default function HomePage() {
               style={{ background: 'linear-gradient(125deg, #131921 0%, #1E3A8A 100%)' }}
             >
               <span className="badge" style={{ background: '#FF9900', color: '#131921' }}>
-                COUPON · KARTORA20
+                COUPON · SWIPE20
               </span>
               <h3>Flat 20% Off Orders Above ₹5,000</h3>
-              <p>Apply code KARTORA20 in your cart on laptops, monitors, headphones &amp; home gear.</p>
+              <p>Apply code SWIPE20 in your cart on laptops, monitors, headphones &amp; home gear.</p>
               <Link to="/products?category=Electronics" className="btn btn-amber btn-md" style={{ marginTop: 6 }}>
                 Shop Now <ArrowRight size={15} />
               </Link>

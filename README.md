@@ -1,6 +1,6 @@
-# Kartora — Modern Indian E-Commerce Storefront
+# SwipeTrack — Modern Indian E-Commerce Storefront
 
-**Kartora** is a responsive, frontend-only e-commerce web application built with **React**, **Vite**, **React Router DOM**, and **Context API**, styled with an **Amazon India + Flipkart** inspired commercial UI and priced entirely in **Indian Rupees (`₹` / INR)**.
+**SwipeTrack** is a responsive, frontend-only e-commerce web application built with **React**, **Vite**, **React Router DOM**, and **Context API**. It features an original, high-contrast commercial brand design priced entirely in **Indian Rupees (`₹` / INR)**.
 
 All state—shopping cart, wishlist, catalog inventory, orders, and user sessions—persists seamlessly in `localStorage` with zero backend required.
 
@@ -13,7 +13,7 @@ All state—shopping cart, wishlist, catalog inventory, orders, and user session
 - **Visual Merchandising Home Page**: Category thumbnail strip, festival hero carousel, bank offers & trust strip, 4-column **Quad Merchandising Cards**, **Deals of the Day** live countdown shelf, Best Sellers, promo banners, and Trending products.
 - **Product Catalog (`/products`)**: 20 realistic mock products across 6 departments (`Electronics`, `Audio`, `Fashion`, `Home & Kitchen`, `Sports & Fitness`, `Watches & Bags`) with category filters, INR price slider (`₹1,000`–`₹1,20,000`) + quick budget pills, rating filter, flash-deals filter, sorting, active filter chips, and pagination.
 - **Product Details (`/products/:id`)**: Sticky gallery with thumbnails, amber **`ADD TO CART`** and fiery orange **`BUY NOW`** actions, INR price + MRP + `% off` + **No Cost EMI**, available bank/coupon offers, interactive **6-digit Indian Pincode Delivery Checker**, specifications table, and customer reviews with live submission.
-- **Shopping Cart & Checkout (`/cart`)**: Quantity controls, item removal, promo codes (`FESTIVE10`, `KARTORA20`, `WELCOME500`), Flipkart-style **Price Details** breakdown (`FREE` delivery above `₹499`, else `₹49`), green savings banner, and checkout modal supporting **UPI (GPay / PhonePe)**, **Credit / Debit Card**, and **Cash on Delivery (COD)**.
+- **Shopping Cart & Checkout (`/cart`)**: Quantity controls, item removal, promo codes (`FESTIVE10`, `SWIPE20`, `WELCOME500`), itemized **Price Details** breakdown (`FREE` delivery above `₹499`, else `₹49`), green savings banner, and checkout modal supporting **UPI (GPay / PhonePe)**, **Credit / Debit Card**, and **Cash on Delivery (COD)**.
 - **Wishlist (`/wishlist`)**: Persistent saved items with one-click **Move to Cart**.
 - **Account & Order History (`/login`, `/register`, `/profile`)**: Full form validation, password visibility toggle, password strength indicator, editable profile details, and order history with line items and statuses.
 - **Seller Admin Dashboard (`/admin`)**: Role-protected portal featuring KPI metrics (`Total Products`, `Total Orders`, `Total Customers`, `Total Revenue`), proportional category distribution bar chart, full **Add / Edit / Delete** product inventory CRUD, and order status management.
@@ -97,7 +97,7 @@ ecommerce/
     │   ├── ProtectedRoute.jsx   # Requires authenticated session
     │   └── AdminRoute.jsx       # Requires authenticated Admin role
     ├── styles/
-    │   └── index.css            # Kartora design tokens & responsive stylesheet
+    │   └── index.css            # SwipeTrack design tokens & responsive stylesheet
     ├── utils/
     │   ├── debounce.js          # Reusable debounce utility with .cancel()
     │   ├── throttle.js          # Reusable throttle utility (leading + trailing + .cancel())
@@ -133,14 +133,14 @@ Rather than isolating technical concepts in separate demo pages, every frontend 
 ### Demo Credentials
 | Role | Email | Password | Access |
 | --- | --- | --- | --- |
-| **Customer** | `customer@kartora.in` | `Customer@123` | Storefront, Cart, Wishlist, `/profile` |
-| **Admin** | `admin@kartora.in` | `Admin@123` | Everything above + `/admin` Seller Console |
+| **Customer** | `customer@swipetrack.in` | `Customer@123` | Storefront, Cart, Wishlist, `/profile` |
+| **Admin** | `admin@swipetrack.in` | `Admin@123` | Everything above + `/admin` Seller Console |
 
 ### Coupon Codes
 | Code | Discount | Minimum Order |
 | --- | --- | --- |
 | `FESTIVE10` | 10% off subtotal | None |
-| `KARTORA20` | 20% off subtotal | `₹5,000` |
+| `SWIPE20` | 20% off subtotal | `₹5,000` |
 | `WELCOME500` | Flat `₹500` off | `₹2,500` |
 
 ---

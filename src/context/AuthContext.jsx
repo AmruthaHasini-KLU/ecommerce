@@ -1,14 +1,14 @@
 import { createContext, useCallback, useEffect, useMemo, useState } from 'react';
 import { readFromStorage, writeToStorage } from '../utils/formatters';
 
-const SESSION_KEY = 'kartora_auth_session_v2';
-const USERS_KEY = 'kartora_registered_users_v2';
+const SESSION_KEY = 'swipetrack_auth_session_v1';
+const USERS_KEY = 'swipetrack_registered_users_v1';
 
 const DEFAULT_USERS = [
   {
     id: 'user-customer-1',
     name: 'Aarav Mehta',
-    email: 'customer@kartora.in',
+    email: 'customer@swipetrack.in',
     password: 'Customer@123',
     role: 'customer',
     phone: '+91 98450 12345',
@@ -18,7 +18,7 @@ const DEFAULT_USERS = [
   {
     id: 'user-admin-1',
     name: 'Riya Sharma',
-    email: 'admin@kartora.in',
+    email: 'admin@swipetrack.in',
     password: 'Admin@123',
     role: 'admin',
     phone: '+91 98201 55440',
@@ -152,8 +152,8 @@ export function AuthProvider({ children }) {
       logout,
       updateProfile,
       demoAccounts: [
-        { role: 'customer', email: 'customer@kartora.in', password: 'Customer@123', label: 'Customer Account' },
-        { role: 'admin', email: 'admin@kartora.in', password: 'Admin@123', label: 'Admin Account' },
+        { role: 'customer', email: 'customer@swipetrack.in', password: 'Customer@123', label: 'Customer Account' },
+        { role: 'admin', email: 'admin@swipetrack.in', password: 'Admin@123', label: 'Admin Account' },
       ],
     }),
     [user, isAuthenticated, isAdmin, hasRole, login, register, logout, updateProfile]

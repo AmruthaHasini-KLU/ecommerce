@@ -147,7 +147,7 @@ export default function AdminDashboardPage() {
     <AdminLayout activeSection={section} onSelectSection={setSection}>
       <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 14, marginBottom: 24 }}>
         <div>
-          <span className="section-eyebrow" style={{ color: 'var(--brand-blue)', fontWeight: 700, fontSize: '0.76rem', textTransform: 'uppercase' }}>Kartora Seller Portal</span>
+          <span className="section-eyebrow" style={{ color: 'var(--brand-blue)', fontWeight: 700, fontSize: '0.76rem', textTransform: 'uppercase' }}>SwipeTrack Seller Portal</span>
           <h1 style={{ fontSize: '1.85rem' }}>
             {section === 'overview'
               ? 'Store Overview & Analytics'

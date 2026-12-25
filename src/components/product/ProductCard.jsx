@@ -10,8 +10,8 @@ import {
 import { Button } from '../common/Button';
 
 /**
- * Memoized Amazon/Flipkart-inspired ProductCard with green rating pill,
- * Kartora Assured badge, INR MRP savings, EMI hint, and Free Delivery tag.
+ * Memoized ProductCard with rating pill, SwipeTrack Assured badge,
+ * INR MRP savings, EMI hint, and Free Delivery tag.
  */
 export const ProductCard = memo(function ProductCard({
   product,

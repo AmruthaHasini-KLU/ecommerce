@@ -174,7 +174,7 @@ export default function ProductDetailsPage() {
         </nav>
 
         <div className="details-layout">
-          {/* Left Sticky Gallery + Action CTAs (Flipkart signature layout) */}
+          {/* Left Sticky Gallery + Action CTAs */}
           <div className="details-gallery-col">
             <img
               src={gallery[selectedImage] || product.image}
@@ -233,7 +233,7 @@ export default function ProductDetailsPage() {
                 </span>
                 {product.assured !== false && (
                   <span className="badge-assured">
-                    <ShieldCheck size={11} /> Kartora Assured
+                    <ShieldCheck size={11} /> SwipeTrack Assured
                   </span>
                 )}
               </div>
@@ -302,7 +302,7 @@ export default function ProductDetailsPage() {
               </div>
               <div className="offer-line">
                 <Tag size={15} color="#16A34A" style={{ flexShrink: 0, marginTop: 2 }} />
-                <span><strong>Coupon Offer:</strong> Apply code <strong>FESTIVE10</strong> for 10% off or <strong>KARTORA20</strong> above ₹5,000.</span>
+                <span><strong>Coupon Offer:</strong> Apply code <strong>FESTIVE10</strong> for 10% off or <strong>SWIPE20</strong> above ₹5,000.</span>
               </div>
               <div className="offer-line">
                 <Tag size={15} color="#16A34A" style={{ flexShrink: 0, marginTop: 2 }} />

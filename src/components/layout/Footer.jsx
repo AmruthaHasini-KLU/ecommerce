@@ -37,9 +37,9 @@ export function Footer() {
           <div className="footer-grid">
             <div>
               <Link to="/" className="brand-logo" style={{ marginBottom: 12, paddingLeft: 0 }}>
-                <span className="brand-mark">K</span>
+                <span className="brand-mark">S</span>
                 <span className="brand-wordmark">
-                  <strong>Kartora</strong>
+                  <strong>SwipeTrack</strong>
                   <span>India&apos;s Assured Store</span>
                 </span>
               </Link>
@@ -117,7 +117,7 @@ export function Footer() {
           </div>
 
           <div className="footer-bottom">
-            <span>© 2026 Kartora Retail India Pvt. Ltd. All rights reserved.</span>
+            <span>© 2026 SwipeTrack Retail India Pvt. Ltd. All rights reserved.</span>
             <span>Bengaluru · Mumbai · New Delhi · Hyderabad · Chennai</span>
           </div>
         </div>

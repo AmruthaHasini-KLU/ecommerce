@@ -1,11 +1,11 @@
 import { createContext, useCallback, useEffect, useMemo, useState } from 'react';
 import { readFromStorage, writeToStorage } from '../utils/formatters';
 
-const CART_STORAGE_KEY = 'kartora_cart_v3';
+const CART_STORAGE_KEY = 'swipetrack_cart_v1';
 
 const COUPONS = {
   FESTIVE10: { code: 'FESTIVE10', type: 'percent', value: 10, label: '10% off subtotal' },
-  KARTORA20: { code: 'KARTORA20', type: 'percent', value: 20, label: '20% off (orders ₹5,000+)', minSpend: 5000 },
+  SWIPE20: { code: 'SWIPE20', type: 'percent', value: 20, label: '20% off (orders ₹5,000+)', minSpend: 5000 },
   WELCOME500: { code: 'WELCOME500', type: 'flat', value: 500, label: '₹500 off (orders ₹2,500+)', minSpend: 2500 },
 };
 
@@ -73,7 +73,7 @@ export function CartProvider({ children }) {
     const code = String(rawCode || '').trim().toUpperCase();
     const coupon = COUPONS[code];
     if (!coupon) {
-      return { success: false, message: 'Invalid coupon code. Try FESTIVE10, KARTORA20, or WELCOME500.' };
+      return { success: false, message: 'Invalid coupon code. Try FESTIVE10, SWIPE20, or WELCOME500.' };
     }
     const subtotal = items.reduce((sum, item) => sum + item.price * item.quantity, 0);
     if (coupon.minSpend && subtotal < coupon.minSpend) {

@@ -74,7 +74,7 @@ export default function RegisterPage() {
         <div className="auth-side-panel">
           <div>
             <span className="badge" style={{ background: 'rgba(255,255,255,0.18)', color: '#fff', marginBottom: 16 }}>
-              Join Kartora
+              Join SwipeTrack
             </span>
             <h1 style={{ fontSize: '2rem', marginBottom: 12 }}>Create Your Account</h1>
             <p style={{ color: 'rgba(255,255,255,0.82)', fontSize: '0.94rem', lineHeight: 1.6 }}>

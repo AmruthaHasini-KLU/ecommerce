@@ -58,9 +58,9 @@ export default function LoginPage() {
         <div className="auth-side-panel">
           <div>
             <span className="badge" style={{ background: 'rgba(255,255,255,0.18)', color: '#fff', marginBottom: 16 }}>
-              Kartora Account
+              SwipeTrack Account
             </span>
-            <h1 style={{ fontSize: '1.9rem', marginBottom: 12 }}>Welcome back to Kartora</h1>
+            <h1 style={{ fontSize: '1.9rem', marginBottom: 12 }}>Welcome back to SwipeTrack</h1>
             <p style={{ color: 'rgba(255,255,255,0.84)', fontSize: '0.92rem', lineHeight: 1.6 }}>
               Get access to your Orders, Wishlist, Saved Addresses &amp; exclusive Festive Bank Offers.
             </p>
@@ -81,7 +81,7 @@ export default function LoginPage() {
         <div className="auth-form-panel">
           <h2 style={{ fontSize: '1.55rem', marginBottom: 6 }}>Sign In</h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', marginBottom: 18 }}>
-            New to Kartora?{' '}
+            New to SwipeTrack?{' '}
             <Link to="/register" style={{ color: 'var(--brand-primary)', fontWeight: 600 }}>
               Create an account
             </Link>

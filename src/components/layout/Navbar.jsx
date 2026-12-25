@@ -134,10 +134,10 @@ export function Navbar({ isScrolled = false }) {
       <header className={`kart-header ${isScrolled ? 'scrolled' : ''}`}>
         <div className="container header-main">
           {/* Brand Logo */}
-          <Link to="/" className="brand-logo" aria-label="Kartora Home">
-            <span className="brand-mark">K</span>
+          <Link to="/" className="brand-logo" aria-label="SwipeTrack Home">
+            <span className="brand-mark">S</span>
             <span className="brand-wordmark">
-              <strong>Kartora</strong>
+              <strong>SwipeTrack</strong>
               <span>Assured Plus ✦</span>
             </span>
           </Link>
@@ -160,7 +160,7 @@ export function Navbar({ isScrolled = false }) {
             </span>
           </button>
 
-          {/* Wide Amazon/Flipkart Style Search Bar */}
+          {/* Wide Search Bar */}
           <div className="search-box-wrap" ref={searchRef}>
             <form className="kart-search-form" onSubmit={handleSearchSubmit} role="search">
               <select
@@ -182,7 +182,7 @@ export function Navbar({ isScrolled = false }) {
                 value={searchInput}
                 onChange={(e) => setSearchInput(e.target.value)}
                 onFocus={() => setSearchFocused(true)}
-                placeholder="Search Kartora.in for laptops, headphones, sneakers & more"
+                placeholder="Search SwipeTrack.in for laptops, headphones, sneakers & more"
                 aria-label="Search products"
               />
 
@@ -282,7 +282,7 @@ export function Navbar({ isScrolled = false }) {
                         className={`badge ${isAdmin ? 'badge-warning' : 'badge-primary'}`}
                         style={{ marginTop: 6 }}
                       >
-                        {isAdmin ? 'Seller / Admin' : 'Kartora Plus Member'}
+                        {isAdmin ? 'Seller / Admin' : 'SwipeTrack Plus Member'}
                       </span>
                     </div>
                     <Link to="/profile" className="dropdown-item" role="menuitem">

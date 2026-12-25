@@ -1,7 +1,7 @@
 import { createContext, useCallback, useEffect, useMemo, useState } from 'react';
 import { readFromStorage, writeToStorage } from '../utils/formatters';
 
-const WISHLIST_STORAGE_KEY = 'kartora_wishlist_v2';
+const WISHLIST_STORAGE_KEY = 'swipetrack_wishlist_v1';
 
 export const WishlistContext = createContext(null);
 

@@ -71,7 +71,7 @@ export default function ProfilePage() {
       <div className="container">
         <div className="section-header" style={{ marginBottom: 24 }}>
           <div>
-            <span style={{ color: 'var(--brand-blue)', fontWeight: 700, fontSize: '0.76rem', textTransform: 'uppercase' }}>Kartora Account</span>
+            <span style={{ color: 'var(--brand-blue)', fontWeight: 700, fontSize: '0.76rem', textTransform: 'uppercase' }}>SwipeTrack Account</span>
             <h1 className="section-title">My Profile</h1>
           </div>
           <div style={{ display: 'flex', gap: 10 }}>

@@ -1,6 +1,6 @@
 /* ==========================================================================
-   KARTORA — Flagship Indian E-Commerce Design System
-   Inspired by Amazon India & Flipkart density, clarity, and trust.
+   SWIPETRACK — Modern Indian E-Commerce Design System
+   Original high-contrast palette, dense merchandising & crisp clarity.
    ========================================================================== */
 
 :root {
@@ -240,7 +240,7 @@ input[type='search']::-webkit-search-decoration {
 }
 
 /* ==========================================================================
-   Iconic Amazon + Flipkart Dual-Tier Header
+   Dual-Tier Header
    ========================================================================== */
 .kart-header {
   position: sticky;
@@ -657,7 +657,7 @@ input[type='search']::-webkit-search-decoration {
   padding-left: 12px;
 }
 
-/* Flipkart-style Visual Category Strip (Homepage) */
+/* Visual Category Strip (Homepage) */
 .visual-cat-strip {
   background: #ffffff;
   border-bottom: 1px solid var(--border-color);
@@ -889,7 +889,7 @@ input[type='search']::-webkit-search-decoration {
 }
 
 /* ==========================================================================
-   Amazon-style 4-Column Quad Merchandising Grid
+   4-Column Quad Merchandising Grid
    ========================================================================== */
 .quad-grid {
   display: grid;
@@ -974,7 +974,7 @@ input[type='search']::-webkit-search-decoration {
 .quad-link:hover { text-decoration: underline; }
 
 /* ==========================================================================
-   Section Container (Flipkart White Shelf)
+   Section Container (White Shelf)
    ========================================================================== */
 .shelf-card {
   background: #ffffff;
@@ -1034,7 +1034,7 @@ input[type='search']::-webkit-search-decoration {
 }
 
 /* ==========================================================================
-   Flipkart / Amazon Product Grid & Cards
+   Product Grid & Cards
    ========================================================================== */
 .product-grid {
   display: grid;
@@ -1185,7 +1185,7 @@ input[type='search']::-webkit-search-decoration {
 }
 .product-title:hover { color: var(--brand-blue); }
 
-/* Flipkart iconic green rating pill */
+/* Green rating pill */
 .rating-pill-row {
   display: flex;
   align-items: center;
@@ -1458,7 +1458,7 @@ input[type='search']::-webkit-search-decoration {
 .page-btn:disabled { opacity: 0.45; cursor: not-allowed; }
 
 /* ==========================================================================
-   Product Details Page (Amazon/Flipkart Style)
+   Product Details Page
    ========================================================================== */
 .breadcrumb {
   display: flex;
@@ -1986,7 +1986,7 @@ input[type='search']::-webkit-search-decoration {
 .icon-action-btn:hover { background: var(--bg-page); }
 
 /* ==========================================================================
-   Amazon-style Footer
+   Footer
    ========================================================================== */
 .footer-back-top {
   width: 100%;

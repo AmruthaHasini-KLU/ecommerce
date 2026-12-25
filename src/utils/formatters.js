@@ -56,7 +56,7 @@ export function getProductFallbackImage(title = 'Product', category = 'Electroni
       <circle cx="670" cy="120" r="140" fill="rgba(255,255,255,0.08)" />
       <circle cx="120" cy="520" r="190" fill="rgba(255,255,255,0.06)" />
       <text x="400" y="300" font-family="system-ui, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF" text-anchor="middle">${safeTitle}</text>
-      <text x="400" y="346" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="rgba(255,255,255,0.8)" text-anchor="middle" letter-spacing="1.5">${safeCategory} · KARTORA</text>
+      <text x="400" y="346" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="rgba(255,255,255,0.8)" text-anchor="middle" letter-spacing="1.5">${safeCategory} · SWIPETRACK</text>
     </svg>
   `;
   return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;

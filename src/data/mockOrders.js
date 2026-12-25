@@ -1,9 +1,9 @@
 export const INITIAL_ORDERS = [
   {
-    id: 'KRT-90482',
+    id: 'SWT-90482',
     userId: 'user-customer-1',
     customerName: 'Aarav Mehta',
-    customerEmail: 'customer@kartora.in',
+    customerEmail: 'customer@swipetrack.in',
     date: '2026-12-18',
     status: 'Delivered',
     paymentMethod: 'UPI (GPay)',
@@ -29,10 +29,10 @@ export const INITIAL_ORDERS = [
     total: 10297,
   },
   {
-    id: 'KRT-90319',
+    id: 'SWT-90319',
     userId: 'user-customer-1',
     customerName: 'Aarav Mehta',
-    customerEmail: 'customer@kartora.in',
+    customerEmail: 'customer@swipetrack.in',
     date: '2026-12-09',
     status: 'Shipped',
     paymentMethod: 'HDFC Card •••• 4242',
@@ -51,7 +51,7 @@ export const INITIAL_ORDERS = [
     total: 3499,
   },
   {
-    id: 'KRT-90254',
+    id: 'SWT-90254',
     userId: 'user-guest-2',
     customerName: 'Diya Kapoor',
     customerEmail: 'diya.kapoor@example.in',
@@ -73,7 +73,7 @@ export const INITIAL_ORDERS = [
     total: 104990,
   },
   {
-    id: 'KRT-90198',
+    id: 'SWT-90198',
     userId: 'user-guest-3',
     customerName: 'Kabir Verma',
     customerEmail: 'kabir.verma@example.in',
@@ -102,7 +102,7 @@ export const INITIAL_ORDERS = [
     total: 27998,
   },
   {
-    id: 'KRT-90105',
+    id: 'SWT-90105',
     userId: 'user-guest-4',
     customerName: 'Priya Nair',
     customerEmail: 'priya.nair@example.in',
